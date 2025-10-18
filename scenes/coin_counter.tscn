@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://cxr6y4g0bg3gl"]
+
+[ext_resource type="FontFile" uid="uid://dk0e0mx421p7e" path="res://assets/fonts/PixelOperator8.ttf" id="1_bgwb7"]
+[ext_resource type="Script" uid="uid://d0qrr1t4pxrap" path="res://scripts/coin_counter.gd" id="1_dcv3c"]
+
+[node name="CoinCounter" type="Label"]
+offset_right = 236.0
+offset_bottom = 16.0
+theme_override_fonts/font = ExtResource("1_bgwb7")
+text = "No coins collected!"
+script = ExtResource("1_dcv3c")
